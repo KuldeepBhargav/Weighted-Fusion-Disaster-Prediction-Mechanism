@@ -1,0 +1,13 @@
+flask
+flask-sqlalchemy
+pandas
+numpy
+scikit-learn
+tensorflow
+prophet
+plotly
+dash
+dash-bootstrap-components
+folium
+joblib
+psycopg2-binary
